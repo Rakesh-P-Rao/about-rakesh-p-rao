@@ -30,13 +30,15 @@ export default function Home() {
           <h1>{profile.name}</h1>
           <p className="lede">
             I build front ends with React, Next.js and TypeScript.
-            I implement the functionality, connect it to APIs, and turn Figma designs into documented, responsive components.
+            <br />
+            I implement the functionality, connect it to APIs, and turn Figma
+            designs into documented, responsive components.
           </p>
           <p className="actions">
             <a className="btn primary" href={`mailto:${profile.email}`}>
               Email me
             </a>
-            <a className="btn" href={`${base}${profile.resume}`}>
+            <a className="btn" href={`${base}${profile.resume}`} download>
               Download resume
             </a>
           </p>
@@ -47,16 +49,8 @@ export default function Home() {
               <dd>{profile.role}</dd>
             </div>
             <div>
-              <dt>Company</dt>
-              <dd>{profile.company}</dd>
-            </div>
-            <div>
               <dt>Location</dt>
               <dd>{profile.location}</dd>
-            </div>
-            <div>
-              <dt>Since</dt>
-              <dd>{profile.since}</dd>
             </div>
             <div>
               <dt>Stack</dt>
@@ -65,8 +59,8 @@ export default function Home() {
           </dl>
 
           <p className="about">
-            I am a front-end developer who builds fast, accessible and
-            responsive web interfaces with React.js, Next.js, TypeScript,
+            I am a software engineer and front-end developer who builds
+            fast, accessible and responsive web interfaces with React.js, Next.js, TypeScript,
             HTML and CSS. I turn Figma designs into reusable Storybook
             components and connect them to data through BFF layers and a
             headless CMS like Contentstack.
@@ -122,7 +116,15 @@ export default function Home() {
         <footer>
           <p>
             Get in touch at{" "}
-            <a href={`mailto:${profile.email}`}>{profile.email}</a>.
+            <a href={`mailto:${profile.email}`}>{profile.email}</a> or on{" "}
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+            .
           </p>
         </footer>
       </main>
