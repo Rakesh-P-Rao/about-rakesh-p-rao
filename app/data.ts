@@ -11,11 +11,18 @@ export const profile = {
 
 export const projects = [
   {
+    title: "Apple Pay payment integration for Liverpool",
+    date: "Sep 2026 – present",
+    summary:
+      "Adding Apple Pay as a new payment method on the existing Liverpool website. I redesigned the look and feel of the payment selector modal and added Apple Pay support across the apps that need it: My Account, checkout, the thank-you page, cart and the product detail page. I updated the BFF layer for existing and new calls, built new Storybook components for Apple Pay, and loaded the Apple Pay button with the Apple Pay SDK. I also handled the Apple Pay setup steps, domain verification and merchant validation, using the backend API provided by the team. Pages follow the client's Figma designs, with CMS content where needed.",
+    tags: ["React.js", "Next.js", "Storybook", "BFF", "Contentstack", "Figma"],
+  },
+  {
     title: "Apple Livestore multisite for Liverpool",
-    date: "2026",
+    date: "Dec 2025 – Aug 2026",
     summary:
       "Built and integrated a new multisite on the Liverpool e-commerce platform for Apple products. I worked mainly on the front end: Storybook components wired to live data, and Figma designs turned into responsive UI that met UX and business requirements. I also added a BFF layer for front-end data needs and brought in Contentstack-managed content.",
-    tags: ["React.js", "Storybook", "BFF", "Contentstack", "Figma"],
+    tags: ["React.js", "Next.js", "Storybook", "BFF", "Contentstack", "Figma"],
   },
   {
     title: "Professional development",
