@@ -5,6 +5,7 @@ export const profile = {
   location: "Bengaluru, Karnataka, India",
   since: "February 2024",
   email: "mailingrakeshrao@gmail.com",
+  linkedin: "https://www.linkedin.com/in/rakesh-p-rao-a47644251",
   resume: "/Resume_2026_Rakesh_P_Rao.pdf",
   stack: "React.js, Next.js, TypeScript, Node.js",
 };
@@ -21,7 +22,7 @@ export const projects = [
     title: "Apple Livestore multisite for Liverpool",
     date: "Dec 2025 – Aug 2026",
     summary:
-      "Built and integrated a new multisite on the Liverpool e-commerce platform for Apple products. I worked mainly on the front end: Storybook components wired to live data, and Figma designs turned into responsive UI that met UX and business requirements. I also added a BFF layer for front-end data needs and brought in Contentstack-managed content.",
+      "Built and integrated a new multisite on the Liverpool e-commerce platform for Apple products. I worked mainly on the front end: Storybook components wired to live data, and Figma designs turned into responsive UI that met UX and business requirements. I also worked on the BFF layer to support front-end data needs and brought in Contentstack-managed content.",
     tags: ["React.js", "Storybook", "BFF", "Contentstack", "Figma"],
   },
   {
