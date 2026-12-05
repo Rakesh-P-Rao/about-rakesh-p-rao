@@ -29,8 +29,8 @@ export default function Home() {
         <section id="overview" className="hero">
           <h1>{profile.name}</h1>
           <p className="lede">
-            I build e-commerce front ends with React, Next.js and TypeScript,
-            and turn Figma designs into documented, responsive components.
+            I build front ends with React, Next.js and TypeScript.
+            I implement the functionality, connect it to APIs, and turn Figma designs into documented, responsive components.
           </p>
           <p className="actions">
             <a className="btn primary" href={`mailto:${profile.email}`}>
@@ -65,11 +65,16 @@ export default function Home() {
           </dl>
 
           <p className="about">
-            Since February 2024 I have worked on storefront features for
-            e-commerce clients, mostly in React.js with Node.js and Express.js
-            behind them. I care about components that are easy to reuse and
-            easy to read, and I am now working with Next.js and micro frontend
-            architecture.
+            I am a front-end developer who builds fast, accessible and
+            responsive web interfaces with React.js, Next.js, TypeScript,
+            HTML and CSS. I turn Figma designs into reusable Storybook
+            components and connect them to data through BFF layers and a
+            headless CMS like Contentstack.
+          </p>
+          <p className="about">
+            I also work on the back end with Node.js, Express.js and NestJS,
+            and I am comfortable with micro frontend architecture, Git,
+            Postman and Azure DevOps.
           </p>
         </section>
 
