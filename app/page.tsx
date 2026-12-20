@@ -1,4 +1,4 @@
-import { profile, projects, skills } from "./data";
+import { profile, projects, skills, training } from "./data";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -29,13 +29,20 @@ export default function Home() {
         <section id="overview" className="hero">
           <h1>{profile.name}</h1>
           <p className="lede">
-            I build front ends with React, Next.js and TypeScript.
+            Software engineer and front-end developer building scalable,
+            user-focused web applications.
             <br />
-            I implement the functionality, connect it to APIs, and turn Figma
-            designs into documented, responsive components.
+            I turn Figma designs into reusable, responsive components,
+            integrate them with APIs and CMS content, and extend BFF endpoints
+            as features require.
           </p>
           <p className="actions">
-            <a className="btn primary" href={`mailto:${profile.email}`}>
+            <a
+              className="btn primary"
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Email me
             </a>
             <a className="btn" href={`${base}${profile.resume}`} download>
@@ -59,16 +66,11 @@ export default function Home() {
           </dl>
 
           <p className="about">
-            I am a software engineer and front-end developer who builds
-            fast, accessible and responsive web interfaces with React.js, Next.js, TypeScript,
-            HTML and CSS. I turn Figma designs into reusable Storybook
-            components and connect them to data through BFF layers and a
-            headless CMS like Contentstack.
-          </p>
-          <p className="about">
-            I also work on the back end with Node.js, Express.js and NestJS,
-            and I am comfortable with micro frontend architecture, Git,
-            Postman and Azure DevOps.
+            My day-to-day stack is React.js, Next.js, TypeScript, HTML and CSS,
+            with Storybook for components and Contentstack as the CMS. On the
+            back end I add and update NestJS endpoints for BFF layers, write
+            Node.js and Express.js APIs when a feature needs them, and work
+            with Git, Postman and Azure DevOps.
           </p>
         </section>
 
@@ -105,12 +107,21 @@ export default function Home() {
         </section>
 
         <section id="education">
-          <h2>Education and certification</h2>
+          <h2>Education and training</h2>
           <p>
             B.E. in Computer Science and Engineering, Global Academy of
             Technology, Bengaluru. Graduated 2022.
           </p>
-          <p>Salesforce B2C Commerce Cloud Developer certification.</p>
+          <dl className="skills">
+            {training.map((t) => (
+              <div key={t.title}>
+                <dt>{t.date}</dt>
+                <dd>
+                  {t.title}.{t.note ? ` ${t.note}` : ""}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </section>
 
         <footer>
